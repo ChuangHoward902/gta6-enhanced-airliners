@@ -1,0 +1,2 @@
+dfd259423732efed0a9d7fab65da21f6f83741267f2f44db6863a2f9d59fde37  EnhancedAirliners-1.0.zip
+92ecb4f1e01ee2208877d20be61c6ebe1d50996c59ea239fe9f4e5c6e6c33295  mods/EnhancedAirliners.asi (in the zip)
