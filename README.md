@@ -5,7 +5,7 @@ A crash overhaul for the airliners of GTA VI (Xbox build 1.0.2.1) on PC: they bu
 [中文說明在下面](#中文說明)
 
 > [!WARNING]
-> **This is only a concept.** GTA VI's aircraft system is very limited: airliners are barely simulated, they were never made to break open or to burn for minutes, and the game offers mods very little to change that. Many things I wanted were very hard to do, or could not be done at all.
+> **This is only a test version.** GTA VI's aircraft system is very limited: airliners are barely simulated, they were never made to break open or to burn for minutes, and the game offers mods very little to change that. Many things I wanted were very hard to do, or could not be done at all.
 >
 > **Expect bugs, possibly many of them.** Aircraft may behave strangely, parts may look wrong, and the frame rate drops around a crash. Save your game first, and please report what you see.
 
@@ -116,7 +116,7 @@ Please report problems here, not to those projects. Not affiliated with Rockstar
 GTA VI（Xbox 版 1.0.2.1）的客機墜毀增強模組：客機會燃燒、機頂會燒穿、留下看得到客艙的殘骸，機場消防隊也會過來滅火。
 
 > [!WARNING]
-> **這只是一個概念。** GTA VI 的飛機系統很有限：客機幾乎沒有真正的物理模擬，本來就不是做來燒穿或燒好幾分鐘的，遊戲能讓模組改的地方也很少。很多我想做的東西很難實現，有些根本做不到。
+> **這只是測試版。** GTA VI 的飛機系統很有限：客機幾乎沒有真正的物理模擬，本來就不是做來燒穿或燒好幾分鐘的，遊戲能讓模組改的地方也很少。很多我想做的東西很難實現，有些根本做不到。
 >
 > **可能會有很多 BUG。** 飛機可能會有奇怪的動作，外觀可能會出錯，墜毀附近 fps 也會下降。請先存檔，看到問題歡迎回報。
 
