@@ -201,3 +201,5 @@ GTA VI（Xbox 版 1.0.2.1）的客機墜毀增強模組：客機會燃燒、機�
 ## 授權
 
 **Enhanced Airliners 可以免費使用、分享和修改，請註明出處，但不能拿去賣**：[PolyForm Noncommercial License 1.0.0](LICENSE.md)。來自 ViceHook 的部分維持 MIT，完整條文在 [licences](licences)。
+
+<p align="center"><img src="pictures/cat.jpg" alt="A tortoiseshell cat lying on a blue blanket, wide-eyed" width="360"></p>
